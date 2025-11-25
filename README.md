@@ -2,7 +2,7 @@
 
 > Uma Landing Page de alta conversão, desenvolvida com as tecnologias mais recentes do ecossistema React para advogados criminalistas de elite.
 
-![Project Preview](https://advocacia-premium.vercel.app)
+### 🔴 **Demo Ao Vivo:** [https://advocacia-premium.vercel.app](https://advocacia-premium.vercel.app)
 ## 🎯 Sobre o Projeto
 
 Este projeto foi desenvolvido para atender a demanda de um escritório de advocacia criminal em Itumbiara-GO. O objetivo foi criar uma presença digital que transmitisse **autoridade**, **urgência** e **sofisticação**, fugindo dos templates tradicionais.
@@ -61,3 +61,9 @@ Este projeto utiliza o que há de mais moderno no desenvolvimento web atual:
 │   └── page.tsx          # Landing Page (Seções e Conteúdo)
 ├── public/               # Assets (Imagens e Ícones)
 └── package.json
+```
+
+## 🤝 Contribuição
+Contribuições são bem-vindas! Sinta-se à vontade para abrir uma issue ou enviar um pull request.
+
+<div align="center"> Desenvolvido com 💻 e ☕ por <strong>Alta Performance web</strong> </div>
